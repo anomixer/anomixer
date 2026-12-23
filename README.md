@@ -11,7 +11,7 @@ Every screenshot below is a live demo — click it to play.
 
 | | |
 |:--:|:--:|
-| <a href="https://anomixer.github.io/superacan-web/"><img src="screenshots/superacan-web.png" width="420"></a><br>**[Super A'Can Web](https://github.com/anomixer/superacan-web)**<br>Super A'Can online emulator — all 12 games, sound fixes (C++) | <a href="https://a2gsemu-ia.pages.dev/"><img src="screenshots/a2gsemu-alterego.png" width="420"></a><br>**[a2gsemu-ia](https://github.com/anomixer/a2gsemu-ia)**<br>Apple IIgs online emulator — GS² + MAME dual kernel, 210 games (JS) |
+| <a href="https://anomixer.github.io/superacan-web/"><img src="screenshots/superacan-web.png" width="420"></a><br>**[Super A'Can Web](https://github.com/anomixer/superacan-web)**<br>Super A'Can online emulator — all 12 games, sound fixes (C++) | <a href="https://a2gsemu-ia.pages.dev/"><img src="screenshots/a2gsemu-alterego.png" width="420"></a><br>**[a2gsemu-ia](https://github.com/anomixer/a2gsemu-ia)**<br>Apple IIgs online emulator — GS² + MAME + Apple2GTS triple kernel, 211 games (JS) |
 | <a href="https://anomixer.github.io/MameWasm/"><img src="screenshots/MameWasm.png" width="420"></a><br>**[MameWasm](https://github.com/anomixer/MameWasm)**<br>MAME → WebAssembly build factory, plays in a tab (JS) | <a href="https://anomixer.github.io/SamCoupeWeb/"><img src="screenshots/samcoupe-games.png" width="420"></a><br>**[SamCoupeWeb](https://github.com/anomixer/SamCoupeWeb)**<br>Web-native SAM Coupé emulator with the World of SAM library — 210 games (C++) |
 
 - **[AmpleWeb-AI](https://github.com/anomixer/ampleweb-ai)** – MAME web frontend with AI-assisted Zork play (TS)
@@ -32,10 +32,39 @@ Every screenshot below is a live demo — click it to play.
 
 ## 🍎 Apple II VERA
 
-| | |
-|:--:|:--:|
-| <a href="https://anomixer.github.io/veratest/"><img src="screenshots/veratest.png" width="420"></a><br>**[veratest](https://github.com/anomixer/veratest)**<br>7-in-1 VERA test suite: Mode 7 graphics, PSG chiptune, YM2151 FM (ASM) | <a href="https://anomixer.github.io/veramusic/"><img src="screenshots/veramusic.png" width="420"></a><br>**[veramusic](https://github.com/anomixer/veramusic)**<br>Two jukeboxes on one VERA card — PSG + PCM + YM2151 (JS) |
-| <a href="https://anomixer.github.io/verasdtool/"><img src="screenshots/verasdtool.png" width="420"></a><br>**[verasdtool](https://github.com/anomixer/verasdtool)**<br>VERA SD card tool: hex editor, FAT32 formatter, ProDOS driver (ASM) | <a href="https://anomixer.github.io/freegemas/wasm/"><img src="screenshots/freegemas-wasm.png" width="420"></a><br>**[freegemas](https://github.com/anomixer/freegemas)**<br>Bejeweled in C++/SDL2 — Apple //e VERA, IIgs and WASM ports (C) |
+<table>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://anomixer.github.io/beverage/"><img src="screenshots/beverage.png" width="420"></a><br>
+      <a href="https://github.com/anomixer/beverage"><strong>BEVERAGE</strong></a><br>
+      11-in-1 Apple II VERA collection: 32 MB bootable ProDOS HDV, Theme Park launcher, Day/Night themes, stereo PSG music (C/ASM)
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://anomixer.github.io/veratest/"><img src="screenshots/veratest.png" width="420"></a><br>
+      <a href="https://github.com/anomixer/veratest"><strong>veratest</strong></a><br>
+      7-in-1 VERA test suite: Mode 7 graphics, PSG chiptune, YM2151 FM (ASM)
+    </td>
+    <td align="center" width="50%">
+      <a href="https://anomixer.github.io/veramusic/"><img src="screenshots/veramusic.png" width="420"></a><br>
+      <a href="https://github.com/anomixer/veramusic"><strong>veramusic</strong></a><br>
+      Two jukeboxes on one VERA card — PSG + PCM + YM2151 (JS)
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://anomixer.github.io/verasdtool/"><img src="screenshots/verasdtool.png" width="420"></a><br>
+      <a href="https://github.com/anomixer/verasdtool"><strong>verasdtool</strong></a><br>
+      VERA SD card tool: hex editor, FAT32 formatter, ProDOS driver (ASM)
+    </td>
+    <td align="center" width="50%">
+      <a href="https://anomixer.github.io/freegemas/wasm/"><img src="screenshots/freegemas-wasm.png" width="420"></a><br>
+      <a href="https://github.com/anomixer/freegemas"><strong>freegemas</strong></a><br>
+      Bejeweled in C++/SDL2 — Apple //e VERA, IIgs and WASM ports (C)
+    </td>
+  </tr>
+</table>
 
 - **[x16-hero-vera](https://github.com/anomixer/x16-hero-vera)** – Mine Rescue (H.E.R.O.) ported to Apple II VERA (C)
 - **[alter-ego](https://github.com/anomixer/alter-ego)** – NES demo *Alter Ego* adapted to 4 platforms (ASM)
